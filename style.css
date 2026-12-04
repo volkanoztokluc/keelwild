@@ -19,3 +19,11 @@ th { background: #ebe6d8; }
 footer { margin-top: 40px; font-size: .85rem; color: #657575; }
 .cta { display: inline-block; padding: 10px 16px; border-radius: 10px; background: #27686b; color: #fff; text-decoration: none; font-weight: 700; }
 @media (max-width: 520px) { table, thead, tbody, tr, th, td { display: block; } thead { display: none; } td { border: 0; padding: 2px 0; } tr { border-bottom: 1px solid #d7d2c2; padding: 8px 0; } td::before { content: attr(data-h) ": "; font-weight: 700; } }
+/* one page, two languages (lang.js) */
+html[data-lang="en"] .l10n[lang="tr"], html[data-lang="tr"] .l10n[lang="en"] { display: none; }
+html:not([data-lang]) .l10n + .l10n { border-top: 2px solid #d7d2c2; margin-top: 32px; padding-top: 8px; }
+.langs { margin-left: auto; display: flex; border: 1px solid #c9c3b1; border-radius: 999px; overflow: hidden; }
+.langs button { font: inherit; font-size: .88rem; padding: 6px 12px; border: 0; background: transparent; color: #243b3c; cursor: pointer; }
+.langs button[aria-pressed="true"] { background: #27686b; color: #fff; font-weight: 700; }
+.langs button:focus-visible { outline: 3px solid #6b9690; outline-offset: -3px; }
+html:not([data-lang]) .langs { display: none; }
